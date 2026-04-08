@@ -1,0 +1,14 @@
+{
+  "name": "checkpoint-mongoose-nodejs-mongodb",
+  "version": "1.0.0",
+  "description": "Mongoose & NodeJS checkpoint — CRUD operations with MongoDB Atlas",
+  "main": "myApp.js",
+  "scripts": {
+    "start": "node myApp.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1",
+    "mongoose": "^6.0.0"
+  }
+}
